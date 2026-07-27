@@ -1,0 +1,12 @@
+# Expanded toolchain (download from Releases)
+gradle-9.5*/
+android-sdk/
+gradle-home/
+jdk/
+tools/
+pack/
+*.zip
+dist/*.zip
+# local
+.DS_Store
+local.properties
